@@ -1,10 +1,6 @@
 <p align="center">
-  <img src="heimsbru.gif" alt="Heimsbru" width="240" style="border-radius: 24px;" />
+  <img src="heimsbru.gif" alt="Heimsbru" width="240" style="border-radius: 50px;" />
 </p>
-
-# heimsbru
-
-## Projects
 
 | Project | Description | Language |
 |---|---|---|
