@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="heimsbru.gif" alt="Heimsbru" width="480" />
+  <img src="heimsbru.gif" alt="Heimsbru" width="240" style="border-radius: 24px;" />
 </p>
 
 # heimsbru
